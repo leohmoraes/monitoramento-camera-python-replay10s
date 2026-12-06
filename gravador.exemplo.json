@@ -1,0 +1,16 @@
+{
+  "ffmpeg": "ffmpeg",
+  "upload_url": "https://videos.exemplo.com/upload.php",
+  "upload_token": "SUBSTITUA_PELO_TOKEN_DO_SERVIDOR",
+  "logo": null,
+  "spool": "fila",
+  "cameras": {
+    "quadra": {
+      "rtsp": "rtsp://usuario:senha@192.168.1.20:554/caminho-do-stream",
+      "orientation": "horizontal",
+      "rotation": 0,
+      "fps": 15
+    }
+  },
+  "arcade": []
+}

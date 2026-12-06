@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+gravador.json
+fila/
+site/dados/
+gravador-linux/
+gravador-windows/
