@@ -6,7 +6,7 @@ function esc(string $value): string {
     return htmlspecialchars($value, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
 }
 
-$selected = $_GET['camera'] ?? array_key_first($config['cameras']);
+$selected = $_GET['camera'] ?? (string)array_key_first($config['cameras']);
 if (!is_string($selected) || !camera_exists($selected)) {
     http_response_code(404);
     $selected = null;
